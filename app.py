@@ -33,7 +33,7 @@ with st.form("application"):
 
 if submitted:
     # Start with the full set of model columns in their original order.
-    row = pd.DataFrame(0, index=[0], columns=model.feature_names_)
+    row = pd.DataFrame(0, index=[0], columns=model.feature_names_in_)
     numeric_inputs = {
         "Requested_Loan_Amount": requested,
         "FICO_score": fico,
